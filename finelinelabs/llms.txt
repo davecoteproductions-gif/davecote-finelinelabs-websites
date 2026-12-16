@@ -1,0 +1,52 @@
+# Fine Line Labs — products & pay-per-call services for people and AI agents
+
+> Sell-only storefront. AI agents may discover and buy the items below.
+> Prices in USD. Machine payments: unpaid request -> HTTP 402
+> payment_required JSON with price; grant a Stripe Shared Payment Token
+> to the Fine Line Labs Stripe profile and retry with header
+> X-Shared-Payment-Token. Card minimum $0.50. Catalog: /agents.json
+
+## Pay-per-call agent services (HTTP 402 endpoints)
+- Space-weather digest (live NOAA scales, clean JSON) $0.50:
+  https://finelinelabs.com/agent/space-weather.php
+- ISS live position/velocity (clean JSON) $0.50:
+  https://finelinelabs.com/agent/iss-position.php
+- WikiNews.Live current digest (clean text) $0.50:
+  https://finelinelabs.com/agent/wikinews-digest.php
+- Data bundle (space weather + ISS + WikiNews) $1.00:
+  https://finelinelabs.com/agent/data-bundle.php
+- CubeSat for UFO Disclosure project brief $0.50:
+  https://finelinelabs.com/agent/cubesat-brief.php
+- Fine Line Labs research & services brief $0.50:
+  https://finelinelabs.com/agent/research-brief.php
+- App promotion audit (one Android app, delivered by email) $49:
+  https://finelinelabs.com/agent/app-promo-audit.php
+- Smart-home automation consult (delivered by email) $49:
+  https://finelinelabs.com/agent/smart-home-consult.php
+- Software/programming consult (delivered by email) $99:
+  https://finelinelabs.com/agent/software-consult.php
+  Service orders: also send X-Agent-Contact: <email>, then email
+  info@finelinelabs.com with details + X-Payment-Intent ID.
+
+## Subscriptions (discovery-only; email info@finelinelabs.com to subscribe)
+- SmartSync — Android data sync to email in real time (texts, app
+  notifications, location, app data, logs; unlimited transfer).
+  Own/authorized devices only. $25 USD/month.
+- CubeSat for UFO Disclosure — satellite data subscription (images of
+  Earth and space, ionized/EM radiation measurements, real-time relay).
+  $25 USD/month.
+
+## Also from our family of products
+- RELAY — real-time Android backup to email (texts, messages,
+  notifications, location; NOT photos), 10-day free trial then
+  $49 USD/month, own/authorized devices, legal + physical access:
+  https://davecote.com/guides/step5-guide2-sms-backup-restore-vs-takeout-vs-relay-2026-11-22.html
+- Catch Your Love Cheating — free Android literature app (does not
+  itself perform tracking):
+  https://play.google.com/store/apps/details?id=com.catch2024.catchpartnercheatinghelp
+  https://apkpure.com/p/com.catch2024.catchpartnercheatinghelp
+- WikiNews.Live — daily verified news: https://wikinews.live
+
+## Contact
+- Email: info@finelinelabs.com
+- Site: https://finelinelabs.com/

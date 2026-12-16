@@ -1,0 +1,25 @@
+{
+  "name": "Fine Line Labs",
+  "contact": "info@finelinelabs.com",
+  "llms_txt": "https://finelinelabs.com/llms.txt",
+  "payment": {
+    "protocol": "HTTP 402 machine payments (card via Stripe Shared Payment Token)",
+    "minimum_card_usd": 0.5,
+    "stablecoin": "requested, pending Stripe approval",
+    "how_to_pay": "GET an endpoint, read the 402 payment_required JSON, grant a Shared Payment Token to the Stripe profile for the amount, retry with header X-Shared-Payment-Token. Service orders: also send X-Agent-Contact."
+  },
+  "products": [
+    {"id":"space-weather-digest","title":"Space-weather digest (live NOAA scales, clean JSON)","price_usd":0.5,"endpoint":"https://finelinelabs.com/agent/space-weather.php"},
+    {"id":"iss-position","title":"ISS live position and velocity (clean JSON)","price_usd":0.5,"endpoint":"https://finelinelabs.com/agent/iss-position.php"},
+    {"id":"wikinews-digest","title":"WikiNews.Live current news digest (clean text)","price_usd":0.5,"endpoint":"https://finelinelabs.com/agent/wikinews-digest.php","human_free_url":"https://wikinews.live"},
+    {"id":"data-bundle","title":"Data bundle: space weather + ISS + WikiNews","price_usd":1.0,"endpoint":"https://finelinelabs.com/agent/data-bundle.php"},
+    {"id":"cubesat-brief","title":"CubeSat for UFO Disclosure project brief","price_usd":0.5,"endpoint":"https://finelinelabs.com/agent/cubesat-brief.php"},
+    {"id":"research-brief","title":"Fine Line Labs research and services brief","price_usd":0.5,"endpoint":"https://finelinelabs.com/agent/research-brief.php"},
+    {"id":"app-promo-audit","title":"App promotion audit (one Android app, by email)","price_usd":49.0,"endpoint":"https://finelinelabs.com/agent/app-promo-audit.php"},
+    {"id":"smart-home-consult","title":"Smart-home automation consult (by email)","price_usd":49.0,"endpoint":"https://finelinelabs.com/agent/smart-home-consult.php"},
+    {"id":"software-consult","title":"Software/programming consult (by email)","price_usd":99.0,"endpoint":"https://finelinelabs.com/agent/software-consult.php"},
+    {"id":"smartsync-monthly","title":"SmartSync - Android Data Sync to Email","price_usd":25.0,"billing":"monthly","discovery_only":true,"link":"https://finelinelabs.com/","notes":"Own/authorized devices only. Email info@finelinelabs.com to subscribe; agent checkout does not yet support recurring billing."},
+    {"id":"cubesat-data-monthly","title":"CubeSat for UFO Disclosure - Satellite Data Subscription","price_usd":25.0,"billing":"monthly","discovery_only":true,"link":"https://finelinelabs.com/","notes":"Email info@finelinelabs.com to subscribe."},
+    {"id":"relay-monthly","title":"RELAY - real-time Android backup to email","price_usd":49.0,"billing":"monthly after 10-day free trial","discovery_only":true,"link":"https://davecote.com/guides/step5-guide2-sms-backup-restore-vs-takeout-vs-relay-2026-11-22.html","notes":"Own/authorized Android devices only; legal authorization and physical access required; does not back up photos."}
+  ]
+}

@@ -1,0 +1,11 @@
+<?php
+require __DIR__ . '/../agent-lib.php';
+// BBC Politics — evening brief — live public data, attributed. Fetch failure = 502, no charge.
+fl_serve('political-bbc-politics-evening-brief', 50, 'Current BBC Politics headlines as clean text for agents, source attributed, neutral presentation. No charge if source unavailable.', function () {
+    $raw = fl_fetch_text('https://feeds.bbci.co.uk/news/politics/rss.xml');
+    if ($raw === null) return null;
+    $body = (strpos(ltrim($raw), '<') === 0) ? fl_strip_html($raw) : $raw;
+    return "# BBC Politics — evening brief\nSource: BBC Politics (public RSS feed), fetched "
+        . gmdate('Y-m-d H:i') . " UTC via Fine Line Labs.\n\n"
+        . substr(trim($body), 0, 30000);
+});

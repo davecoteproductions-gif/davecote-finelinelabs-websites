@@ -1,0 +1,22 @@
+# Real configuration — NEVER commit keys or profile IDs
+**/agent-config.php
+.env
+.env.*
+!.env.example
+
+# Logs and runtime files
+*.log
+
+# Backups and archives
+*.bak
+*.bak-*
+*.zip
+*.tar
+*.tar.gz
+*~
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+<?php
+require __DIR__ . '/../agent-lib.php';
+// Goes Primary X-Rays (1-Day) — agent brief — live public data, attributed. Fetch failure = 502, no charge.
+fl_serve('space-goes-xrays-1day-agent-brief', 50, 'Live GOES primary X-rays (1-day) from NOAA SWPC public data, repackaged clean for agents (agent brief focus). No charge if source unavailable.', function () {
+    $raw = fl_fetch_text('https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json');
+    if ($raw === null) return null;
+    $body = (strpos(ltrim($raw), '<') === 0) ? fl_strip_html($raw) : $raw;
+    return "# Goes Primary X-Rays (1-Day) — agent brief\nSource: NOAA Space Weather Prediction Center (public data), fetched "
+        . gmdate('Y-m-d H:i') . " UTC via Fine Line Labs.\n\n"
+        . substr(trim($body), 0, 30000);
+});

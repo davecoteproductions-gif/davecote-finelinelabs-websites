@@ -1,0 +1,49 @@
+# Dave Cote Technologies — products for people and AI agents
+
+> Sell-only storefront. AI agents may discover and buy the items below.
+> Human pages stay free to read. Prices in USD.
+
+## RELAY — real-time Android backup to email
+- What: backs up texts, messages, notifications and location from an Android
+  phone to the owner's email in real time. Does NOT back up photos.
+- Who: parents (a minor child's device), employers (company devices), and
+  owners backing up their own device. Legal authorization and physical
+  access to the device are required to install; a persistent notification
+  runs on the device.
+- Price: 10-day free trial, then $49 USD/month. Cancel anytime via
+  info@davecote.com.
+- Start here (guide + signup): https://davecote.com/guides/step5-guide2-sms-backup-restore-vs-takeout-vs-relay-2026-11-22.html
+- Product page: https://davecote.com/relay.html
+- Agent purchase path: discovery listing in the Stripe agentic catalog
+  (profile @davecote); checkout completes at the guide link above because
+  agent checkout does not yet support trials/recurring billing.
+
+## Catch Your Love Cheating — free Android literature app
+- What: literature and guides about trust, fidelity and checking in on your
+  own habits. It does not itself perform tracking.
+- Price: free.
+- Google Play: https://play.google.com/store/apps/details?id=com.catch2024.catchpartnercheatinghelp
+- APKPure: https://apkpure.com/p/com.catch2024.catchpartnercheatinghelp
+
+## Guides (free for humans, paid clean-text for agents)
+- Guide 1 — Back up Android texts to email:
+  https://davecote.com/guides/step5-guide1-backup-android-texts-to-email-2026-11-18.html
+- Guide 2 — SMS backup/restore vs Google Takeout vs RELAY:
+  https://davecote.com/guides/step5-guide2-sms-backup-restore-vs-takeout-vs-relay-2026-11-22.html
+- Guide 3 — Location history and notification backup:
+  https://www.davecote.com/guides/step5-guide3-location-history-notification-backup-2026-12-09.html
+- Agent mini-purchases (machine payments, HTTP 402): $0.50 per guide read,
+  $1.00 for all three. Endpoints (once uploaded):
+  https://davecote.com/agent/guide1.php
+  https://davecote.com/agent/guide2.php
+  https://davecote.com/agent/guide3.php
+  https://davecote.com/agent/guides-bundle.php
+
+## WikiNews.Live
+- Daily verified news digest with images and summaries: https://wikinews.live
+- Agent mini-purchase: $0.50 per digest read when machine-payment endpoints launch.
+- Facebook: https://www.facebook.com/profile.php?id=100087184951182
+
+## Contact
+- Email: info@davecote.com
+- Stripe profile: @davecote (Dave Cote dba Dave Cote Technologies)

@@ -1,0 +1,69 @@
+{
+  "merchant": {
+    "name": "Fine Line Productions Limited",
+    "brand": "RELAY by Dave Cote",
+    "website": "https://davecote.com",
+    "support_email": "info@davecote.com"
+  },
+  "products": [
+    {
+      "id": "relay-monthly",
+      "title": "RELAY \u2014 Real-Time Backup for Your Own Android Devices",
+      "description": "Real-time backup of Android texts, SMS, MMS, app messages, notifications and location to your email, as they happen. For parents backing up a minor child's device and owners backing up their own devices. Installed with legal authorization and physical access; visible on the phone with a persistent notification. 10-day free trial, then $49 USD/month, cancel anytime via info@davecote.com. Does not back up photos.",
+      "url": "https://davecote.com/relay.html",
+      "guide_url": "https://davecote.com/guides/step5-guide2-sms-backup-restore-vs-takeout-vs-relay-2026-11-22.html",
+      "price": {
+        "amount": 4900,
+        "currency": "usd",
+        "interval": "month",
+        "trial_days": 10
+      },
+      "platform": "Android",
+      "category": "Software > Backup",
+      "availability": "in_stock",
+      "fulfillment": "digital_delivery_email"
+    },
+    {
+      "id": "catch-free",
+      "title": "Catch Your Love Cheating \u2014 Free Check-In Literature App",
+      "description": "Free Android app with literature and guides about relationship anxiety and check-in habits, for devices you own. Does not itself track or read messages.",
+      "url": "https://play.google.com/store/apps/details?id=com.catch2024.catchpartnercheatinghelp",
+      "alt_url": "https://apkpure.com/p/com.catch2024.catchpartnercheatinghelp",
+      "price": {
+        "amount": 0,
+        "currency": "usd"
+      },
+      "platform": "Android",
+      "category": "Software > Lifestyle",
+      "availability": "in_stock",
+      "fulfillment": "app_store_download"
+    },
+    {
+      "id": "wikinews-daily",
+      "title": "WikiNews.Live Daily News Digest",
+      "description": "Daily curated science and world news articles with images and summaries, refreshed daily. Agent mini-purchase per article read via machine payments when endpoints launch; humans read free.",
+      "url": "https://wikinews.live",
+      "price": {
+        "amount": 50,
+        "currency": "usd",
+        "unit": "article_read"
+      },
+      "category": "News",
+      "availability": "in_stock",
+      "fulfillment": "digital_content"
+    },
+    {
+      "id": "wikinews-facebook",
+      "title": "WikiNews.Live on Facebook",
+      "description": "Daily news article posts with images and summaries on the WikiNews.Live Facebook page.",
+      "url": "https://www.facebook.com/profile.php?id=100087184951182",
+      "price": {
+        "amount": 0,
+        "currency": "usd"
+      },
+      "category": "News",
+      "availability": "in_stock",
+      "fulfillment": "social_page"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<?php
+require __DIR__ . '/../agent-lib.php';
+// BBC Business — agent brief — live public data, attributed. Fetch failure = 502, no charge.
+fl_serve('news-bbc-business-agent-brief', 50, 'Current BBC Business headlines as clean text for agents (agent brief). Source attributed; summaries/link only, no republication of full articles. No charge if source unavailable.', function () {
+    $raw = fl_fetch_text('https://feeds.bbci.co.uk/news/business/rss.xml');
+    if ($raw === null) return null;
+    $body = (strpos(ltrim($raw), '<') === 0) ? fl_strip_html($raw) : $raw;
+    return "# BBC Business — agent brief\nSource: BBC Business (public RSS feed), fetched "
+        . gmdate('Y-m-d H:i') . " UTC via Fine Line Labs.\n\n"
+        . substr(trim($body), 0, 30000);
+});
