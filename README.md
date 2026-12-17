@@ -68,3 +68,13 @@ do not mix their keys.
   (`info@finelinelabs.com`, `info@davecote.com`) are the published
   site contacts.
 - License: see `LICENSE` (placeholder — owner to choose).
+
+## December 16, 2026 update — ZIP-only app downloads
+
+Customer app downloads on https://davecote.com,
+https://finelinelabs.com and https://cbtherapy.life changed from
+direct .apk files to ZIP files (download the ZIP, extract it, then
+install the APK inside). Sanitized placeholders:
+`davecote/app-download.html`, `finelinelabs/app-download.html`,
+`cbtherapy/app-download.html`. Payment/checkout code (charge.php
+and similar) is intentionally excluded from this repository.
